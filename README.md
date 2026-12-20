@@ -5,3 +5,6 @@ Features added independent of the tutorial:
 2) I experimented creating my own Left Drawer
 
 Thankyou for reading !! :)
+
+
+Future Upgrades: Better resizing and spatial use
